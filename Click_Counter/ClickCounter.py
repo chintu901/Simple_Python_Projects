@@ -1,5 +1,4 @@
 import customtkinter as ctk
-import math
 from PIL import Image
 import os
 
