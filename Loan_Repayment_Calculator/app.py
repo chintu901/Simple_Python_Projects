@@ -1,5 +1,5 @@
 import customtkinter as ctk
-
+import
 class LoanRepaymentCalculator(ctk.CTk):
     def __init__(self):
         super().__init__()
