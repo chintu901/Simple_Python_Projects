@@ -13,7 +13,7 @@ app.resizable(False, False)
 Frame = ctk.CTkFrame(app)
 Frame.pack(fill="both", expand=True)
 
-# Load image that file
+# Load image that file have 
 BASE_DIR = os.path.dirname(os.path.realpath(__file__))
 ICON_DIR = os.path.join(BASE_DIR, "res")
 
