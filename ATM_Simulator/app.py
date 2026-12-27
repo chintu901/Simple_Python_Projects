@@ -2,8 +2,6 @@ import customtkinter as ctk
 from PIL import Image
 from tkinter import messagebox
 
-amount = 1000
-
 bank_balance = 2000
 
 items = []
