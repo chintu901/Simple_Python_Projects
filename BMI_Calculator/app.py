@@ -1,6 +1,5 @@
 import customtkinter as ctk
 from tkinter import messagebox
-import math
 
 class BMICalculator(ctk.CTk):
     def __init__(self):
