@@ -1,5 +1,5 @@
 import customtkinter as ctk
-import maathe
+import maathe as
 from PIL import Image
 import os
 
